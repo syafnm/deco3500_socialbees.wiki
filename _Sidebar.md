@@ -2,5 +2,5 @@
 * [[Home]]
 * [[Design Process Overview]]
 * [[Ethical Considerations]]
-* [[Stand-up Records]]
+* [[Stand‐up Records]]
 * [[References]]
