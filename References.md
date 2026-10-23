@@ -1,0 +1,12 @@
+# References
+
+1. Bergtold, J. S., & Shanoyan, A. (2024). Assessment of group formation methods on performance in group-based learning activities. Frontiers in Education, 9, 1362211. https://doi.org/10.3389/feduc.2024.1362211 
+2. De Matos Fernandes, C. A., Hoffman, M., & Brouwer, J. (2024). Antecedents of student team formation in higher education. Learning and Instruction, 92, 101931. https://doi.org/10.1016/j.learninstruc.2024.101931 
+3. Gómez-Zará, D., DeChurch, L. A., & Contractor, N. S. (2020). A Taxonomy of Team-Assembly Systems: Understanding How People Use Technologies to Form Teams. Proceedings of the ACM on Human-Computer Interaction, 4(CSCW2), 1–36. https://doi.org/10.1145/3415252 
+4. Gómez-Zará, D., Paras, M., Twyman, M., Lane, J. N., DeChurch, L. A., & Contractor, N. S. (2019). Who Would You Like to Work With? Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems, 1–15. https://doi.org/10.1145/3290605.3300889 
+5. Hastings, E. M., Alamri, A., Kuznetsov, A., Pisarczyk, C., Karahalios, K., Marinov, D., & Bailey, B. P. (2020). LIFT: Integrating Stakeholder Voices into Algorithmic Team Formation. Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems, 1–13. https://doi.org/10.1145/3313831.3376797 
+6. Liang, C., Toyokawa, Y., & Ogata, H. (2025). Optimizing group formation with a mixed genetic algorithm: An empirical study in active reading using marker data. International Journal of Computer-Supported Collaborative Learning, 20(4), 519–548. https://doi.org/10.1007/s11412-025-09452-9 
+7. Maguire, D., & Keceli, Y. (2024). The impact of formation and diversity on student team conflict. Active Learning in Higher Education, 25(3), 409–423. https://doi.org/10.1177/14697874221144998 
+8. Maqtary, N., Mohsen, A., & Bechkoum, K. (2019). Group Formation Techniques in Computer-Supported Collaborative Learning: A Systematic Literature Review. Technology, Knowledge and Learning, 24(2), 169–190. https://doi.org/10.1007/s10758-017-9332-1 
+9. Müller, A., Bellhäuser, H., Konert, J., & Röpke, R. (n.d.). Effects of Group Formation on Student Satisfaction and Performance: A Field Experiment. 
+Sublett, L. W., Johnston, A. M., Walther, C. A. P., Seahorn, C., Moreno, G. L., & Brownlee, L. (2024). Speed-Interviewing for Classroom Group Formation: How a Clever Twist on the Classic “Speed-Dating” Tradition Enhances Small Group Coursework. Teaching of Psychology, 51(4), 478–483. https://doi.org/10.1177/00986283221134034 
