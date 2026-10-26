@@ -62,3 +62,18 @@ The evaluation highlighted four considerations. First, visual clarity and access
 Third, expressing interest should be distinguishable from committing to a team. Finally, the matching process should allow meaningful participation and accommodate different group sizes. 
 
 Our evaluation focused on participants’ immediate experiences. It did not establish whether the resulting teams would collaborate more effectively over time, and further testing would be needed to assess the concept in larger classrooms. 
+
+# Team Contribution
+
+The project involved research, problem framing, interaction design, visual design, prototyping, and evaluation.
+
+- **Tirta Akdi Toma Mesoya Hulu (Team Lead)**: Coordinated project activities, monitored progress, helped maintain project scope, contributed to concept and prototype development. 
+- **Adine Sava Nathania (Visual & Interface Designer)**: Contributed wireframes, interface design, design systems, and poster collateral. 
+- **Anjali (Research and Problem Framing)**: Contributed to research, problem framing, and coding for the final prototype. 
+- **Lok Yiu Chan (Dorothy) (Prototype & Evaluation Lead)**: Contributed to prototype development and integration, evaluation planning and implementation, results analysis, and prototype refinement. 
+- **Syafira Nurilhaq Maulidya (Interaction Designer)**: Contributed user flows, task flows, information architecture, and early design artefacts. 
+
+Although each member had primary responsibilities, the project was developed collaboratively. Team members worked together across research, ideation, design, prototyping, testing, and evaluation. We shared feedback, discussed decisions, and helped one another throughout the process. Individual roles helped coordinate the work, but tasks were not carried out in isolation; progress depended on contributions and collaboration across the team. Each team member was also responsible for conducting interviews and testing.
+
+# Conclusion
+Team Up! explored how structured activities could make interactions between unfamiliar classmates more comfortable. Testing showed that clues could initiate conversations but did not necessarily provide enough information for informed team-formation decisions. The findings highlighted accessibility, further interaction before commitment, meaningful participation, and scalability as important considerations for future development.
