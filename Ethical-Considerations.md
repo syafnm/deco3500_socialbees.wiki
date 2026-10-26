@@ -1,5 +1,7 @@
 # Ethical Considerations
 
+_Framework: Ethical Disclaimer Canvas_
+
 ## The Current Situation
 Forming teams with unfamiliar classmates can be uncomfortable, as students may struggle to initiate conversations and identify compatible teammates. Team Up! is a website that helps students discover potential teammates through personalised profiles, guided conversation prompts, and private expressions of interest. It also provides a tutor dashboard to review student connections, identify mutual interest, and explore complementary skills to support the formation of balanced teams. 
 
