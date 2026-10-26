@@ -26,7 +26,7 @@ Exploring image-based and text-based clues allowed us to examine different ways 
 
 # Prototype Testing and Evaluation
 On 17 September 2026, we tested image-based and text-based clue activities. 
-|<img width="1294" height="916" alt="PrototypeTesting" src="https://github.com/user-attachments/assets/4c254de1-ddce-4805-b29e-656da0f7e782" />|
+|<img width="1294" alt="PrototypeTesting" src="https://github.com/user-attachments/assets/4c254de1-ddce-4805-b29e-656da0f7e782" />|
 | :--: |
 |**Figure 4**: *Prototype testing*|
 
