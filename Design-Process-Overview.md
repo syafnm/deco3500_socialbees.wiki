@@ -5,6 +5,8 @@ Gómez-Zará et al. (2019, 2020) examined teammate selection, social connections
 
 Our interviews explored how students selected teammates and what information they wanted before committing to a team. These findings informed our design opportunity: helping students interact with unfamiliar classmates and understand potential collaborators before making team-formation decisions.
 
+The research helped us frame team formation as more than simply finding students to work together. Students also needed opportunities to interact and learn about potential collaborators before making a decision. This informed our exploration of activities that could provide a shared starting point for conversation. Rather than assuming that matching students automatically produces compatible teams, we explored how structured interactions might help students discover connections while recognising that further discussion could still be necessary. 
+
 # Concept Development
 We explored question cards, playful profiles, shared-interest activities, bingo, missions, and treasure hunts as ways to make starting conversations less uncomfortable. 
 
@@ -15,6 +17,9 @@ Our early concept used a puzzle-based activity in which students received indivi
 |**Figure 1**: *Puzzle-based activity*|**Figure 2**: *Image-based and text-based activity*|
 
 These concepts aimed to provide conversation starters rather than expecting students to approach unfamiliar classmates without an initial point of connection.
+
+Exploring image-based and text-based clues allowed us to examine different ways of initiating interaction. Image-based clues relied on visual information that participants could describe and discuss, while text-based clues required participants to interpret written descriptions. Both approaches encouraged participants to communicate, but they created different demands during the activity. We also explored the fingerprint interaction as a way of representing agreement between participants. These explorations helped us examine not only how students might begin conversations, but also how the interaction could influence their decisions about forming teams.
+
 |<img height="500" alt="Storyboard" src="https://github.com/user-attachments/assets/75ecb1f6-8659-439f-b9bf-3029a0b78104" />|
 | :--: |
 |**Figure 3**: *Storyboard of the concept*|
@@ -24,17 +29,32 @@ On 17 September 2026, we tested image-based and text-based clue activities.
 |<img width="400" alt="Prototype" src="https://github.com/user-attachments/assets/4b620e4c-f4ec-49ca-b7bb-a0b957b198fd" />|
 | :--: |
 |**Figure 4**: *Prototype testing*|
-## Image-based clues
 
-Participants generally found images easier to understand and useful for starting conversations. However, matches could still feel random because the cards determined the groups rather than meaningful information about participants. 
+### Key feedback from testing
 
-## Text-based clues 
+**1. Clue clarity and accessibility**
 
-Participants discussed and interpreted riddle-like descriptions, but some found the clues difficult or unclear. They raised concerns about language accessibility and the possibility that difficulty understanding a clue could create social pressure. 
+- Image-based clues were easier to understand and helped initiate conversations. 
+- Text-based clues were sometimes too difficult or specific, requiring more effort to interpret. 
+- Difficult clues could create additional pressure for participants. 
 
-## Feedback on team formation
+Participants generally found visual clues easier to engage with because they provided a clear starting point for discussion. In contrast, some participants struggled to interpret the text-based clues, highlighting the importance of accessible language and appropriate clue complexity. 
 
-Participants explained that enjoying an icebreaker did not necessarily provide enough information to choose teammates. They wanted more conversation before making that decision. Participants also questioned whether the fingerprint interaction implied commitment too early. Scalability was another concern because an activity designed for six participants might not work equally well in larger classrooms.
+**2. Interaction and engagement**
+
+- Both activities encouraged participants to talk and interact with unfamiliar classmates. 
+- Participants wanted more opportunities to explore different people and learn about them. 
+
+Although the activities helped initiate conversations, participants indicated that an icebreaker alone was not enough to help them decide whether someone would be a suitable teammate. They wanted more opportunities to interact and understand potential collaborators before making that decision. 
+
+**3. Commitment and team formation**
+
+- Some participants found the fingerprint interaction awkward or uncomfortable. 
+- Participants were unsure about committing to a team too early. 
+- The matching process could feel random because groups were determined by the cards. 
+- Participants raised concerns about whether the activity could work with larger groups. 
+
+These findings highlighted a distinction between encouraging initial interaction and supporting meaningful team formation. Participants needed more information and opportunities to interact before committing to a team. The feedback also raised questions about how the matching process could give participants more influence over their choices and accommodate larger classrooms.
 
 # Design Implications and Limitation
 The evaluation highlighted four considerations. First, visual clarity and accessible language matter because difficult clues can introduce unnecessary cognitive effort and social pressure. Second, starting conversations is different from assessing compatibility; students may need more interaction before choosing teammates. 
