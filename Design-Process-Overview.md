@@ -20,13 +20,13 @@ These concepts aimed to provide conversation starters rather than expecting stud
 
 Exploring image-based and text-based clues allowed us to examine different ways of initiating interaction. Image-based clues relied on visual information that participants could describe and discuss, while text-based clues required participants to interpret written descriptions. Both approaches encouraged participants to communicate, but they created different demands during the activity. We also explored the fingerprint interaction as a way of representing agreement between participants. These explorations helped us examine not only how students might begin conversations, but also how the interaction could influence their decisions about forming teams.
 
-|<img height="500" alt="Storyboard" src="https://github.com/user-attachments/assets/75ecb1f6-8659-439f-b9bf-3029a0b78104" />|
+|<img width="500" alt="Storyboard" src="https://github.com/user-attachments/assets/75ecb1f6-8659-439f-b9bf-3029a0b78104" />|
 | :--: |
 |**Figure 3**: *Storyboard of the concept*|
 
 # Prototype Testing and Evaluation
 On 17 September 2026, we tested image-based and text-based clue activities. 
-|<img width="400" alt="Prototype" src="https://github.com/user-attachments/assets/4b620e4c-f4ec-49ca-b7bb-a0b957b198fd" />|
+|<img width="1294" height="916" alt="PrototypeTesting" src="https://github.com/user-attachments/assets/4c254de1-ddce-4805-b29e-656da0f7e782" />|
 | :--: |
 |**Figure 4**: *Prototype testing*|
 
